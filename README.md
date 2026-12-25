@@ -9,8 +9,8 @@ Works for any constraint-heavy live-search task — hotels, laptops, flights, re
 **1. Clone + backend deps** (Python 3.10+):
 
 ```bash
-git clone git@github.com:atharvb7/serpapi-hackthon.git
-cd serpapi-hackthon
+git clone https://github.com/atharvb7/proofgate.git
+cd proofgate
 pip install -r requirements.txt
 ```
 
